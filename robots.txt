@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://erixtech.github.io/sitemap.xml
